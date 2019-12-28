@@ -6,5 +6,6 @@ Wie gut ist dein Passwort? Teste dein Passwort ohne es ins Netz zu schicken:
 1. hash_md5_sha1_sha256_google_versteckte_Eingabe.py
 2. hash_md5_sha1_sha256_google.py
 
+als kleines Beispiel für den enormen Nutzen dieser Technologie.
 
 
